@@ -1,0 +1,7 @@
+Generally speaking, the time an algorithm takes to complete is dependant on the size of its input. Therefore it is common to describe this running time in relation to the input size (Cormen et al., 2022). A useful notation to express these relationships is known as asymptotic notation (Cormen et al., 2022, p. 3). Usually, an algorithm with a lower asymptotic time will be faster except in small inputs (Cormen et al., 2022, p. 43). However, asymptotic notation does not only describe time complexity of algorithms, as it "actually applies to functions" (Cormen et al., 2022, p. 44), and thus can describe just about any other aspect of algorithms, such as their space complexity (Cormen et al., 2022, p. 44).
+
+Asymptotic notation for the most part is only concerned about the most siginificant terms in a mathematical expression (Sedgewick, 1997, p. 45). It suppresses detail, allowing to focus on the most important terms. Even though, as Sedgewick explains, asymptotic notation is not all that matters, it does provide accurate approximations that allow to make informed choices and draw comparisons between algorithms.
+
+Some asymptotic notations which are appropiate to study the running times of algorithms include θ (Big Theta), O (Big O), and Ω (Big Omega) notations (Cormen et al., 2022, p. 44).
+
+![asymptotic_01](https://user-images.githubusercontent.com/52013991/170870442-f47c1098-d83d-4286-826e-f22a83db9041.png)
