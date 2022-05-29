@@ -2,7 +2,7 @@ Astrachan, O. (2003). Bubble sort. _ACM SIGCSE Bulletin_, 35(1), 1–5. https://
 
 Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). _Introduction to algorithms_. MIT press.  
 
-Knuth, D. E. (1970). The analysis of algorithms. _Actes Du Congres International Des Mathématiciens_ (Nice, 1970), 3, 269–274.  
+Knuth, D. E. (1970). The analysis of algorithms. _Actes Du Congres International Des Mathématiciens (Nice, 1970), 3_, 269–274.  
 
 Knuth, D. E. (1997). _The art of computer programming_ (Vol. 3). Pearson Education.  
 
